@@ -7,12 +7,12 @@
 Summary:	Math::GMP Perl module - high speed arbitrary size integer math
 Summary(pl.UTF-8):	Moduł Perla Math::GMP - szybka arytmetyka liczb całkowitych o dowolnym rozmiarze
 Name:		perl-Math-GMP
-Version:	2.20
-Release:	7
+Version:	2.25
+Release:	1
 License:	LGPL v2+
 Group:		Development/Languages/Perl
 Source0:	http://www.cpan.org/modules/by-module/Math/%{pdir}-%{pnam}-%{version}.tar.gz
-# Source0-md5:	817f68db8aa05ca82d0da6a6a5f02f03
+# Source0-md5:	03015d98dd630c4d96d873a1704fd753
 URL:		http://search.cpan.org/dist/Math-GMP/
 BuildRequires:	gmp-devel
 BuildRequires:	perl-Alien-GMP
